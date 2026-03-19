@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1773881139164",
+    "image": "/uploads/750aa9d4ecd55c99f8fa86270288d6d2",
+    "lat": 24.8591,
+    "lng": 66.9983,
+    "userId": "YOUR_USER_ID_HERE",
+    "comments": [
+      {
+        "id": "1773892159838",
+        "userId": "YOUR_USER_ID_HERE",
+        "text": "awesome",
+        "timestamp": "2026-03-19T03:49:19.838Z"
+      }
+    ],
+    "likes": [
+      "YOUR_USER_ID_HERE"
+    ]
+  },
+  {
+    "id": "1773881194882",
+    "image": "/uploads/dab8142652286825d644b72383b4be62",
+    "lat": 24.85897778776811,
+    "lng": 66.99779391288759,
+    "userId": "YOUR_USER_ID_HERE",
+    "comments": []
+  },
+  {
+    "id": "1773881858062",
+    "image": "/uploads/a8af4f08987da88b810ce96680906117",
+    "lat": 24.85871008162669,
+    "lng": 66.99918866157533,
+    "userId": "YOUR_USER_ID_HERE",
+    "comments": []
+  },
+  {
+    "id": "1773881909609",
+    "image": "/uploads/8ead0a1d7e5e979ead7a6650a86b9430",
+    "lat": 24.857624648969562,
+    "lng": 66.99866294860841,
+    "userId": "YOUR_USER_ID_HERE",
+    "comments": []
+  }
+]
